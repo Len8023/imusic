@@ -20,7 +20,12 @@ let package = Package(
             ],
             path: "Sources/Kumone",
             exclude: ["Resources"],
-            resources: [.copy("LXUserAPIPreload.js")],
+            resources: [
+                .copy("LXUserAPIPreload.js"),
+                // Bundled display font for the swipe feed (FZXingKai-S04).
+                // Registered at runtime by AppFont; see DesignSystem/AppFont.swift.
+                .copy("FZXingKai-S04.ttf"),
+            ],
             swiftSettings: [
                 .swiftLanguageMode(.v5),
             ]

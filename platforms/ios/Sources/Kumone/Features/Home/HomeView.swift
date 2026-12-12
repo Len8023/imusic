@@ -675,6 +675,21 @@ struct HomeView: View {
                         }
                         .buttonStyle(.interactiveCard)
                     }
+
+                    // Swipe feed: full-screen vertical cards, one song per
+                    // page, with a category picker on top.
+                    NavigationLink {
+                        SwipeCategoryPickerView()
+                    } label: {
+                        FeatureCard(
+                            eyebrow: String(localized: "刷歌"),
+                            title: String(localized: "刷歌"),
+                            subtitle: String(localized: "上下滑动，像刷短视频一样听歌"),
+                            icon: "rectangle.stack",
+                            size: size
+                        )
+                    }
+                    .buttonStyle(.interactiveCard)
                 }
                 .scrollTargetLayout()
             }
