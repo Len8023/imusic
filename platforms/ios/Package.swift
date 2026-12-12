@@ -24,7 +24,7 @@ let package = Package(
                 .copy("LXUserAPIPreload.js"),
                 // Bundled display font for the swipe feed (FZXingKai-S04).
                 // Registered at runtime by AppFont; see DesignSystem/AppFont.swift.
-                .copy("FZXingKai-S04.ttf"),
+                .copy("upload.ttf"),
             ],
             swiftSettings: [
                 .swiftLanguageMode(.v5),

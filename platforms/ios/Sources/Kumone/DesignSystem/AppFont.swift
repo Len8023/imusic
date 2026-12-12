@@ -22,7 +22,7 @@ enum AppFont {
     static func registerIfNeeded() {
         guard !registered else { return }
         registered = true
-        guard let url = Bundle.module.url(forResource: "FZXingKai-S04", withExtension: "ttf") else {
+        guard let url = Bundle.module.url(forResource: "upload", withExtension: "ttf") else {
             return
         }
         CTFontManagerRegisterFontsForURL(url as CFURL, .process, nil)
